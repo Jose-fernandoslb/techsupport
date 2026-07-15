@@ -1,0 +1,283 @@
+:root {
+    --bg-dark: #070d19;
+    --card-dark: #0d1627;
+    --border-dark: #1b2a47;
+    --text-dark: #ffffff;
+    --text-muted-dark: #8c9ba5;
+    
+    --bg-light: #f4f6f9;
+    --card-light: #ffffff;
+    --border-light: #e5e9f0;
+    --text-light: #1e293b;
+    --text-muted-light: #64748b;
+    
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --success: #10b981;
+    --info: #3b82f6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Auth Screens (Dark Theme) */
+body.auth-body {
+    background-color: var(--bg-dark);
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.auth-container {
+    background: var(--card-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 440px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.brand-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.brand-header i {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.brand-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.brand-header span {
+    font-size: 11px;
+    color: var(--text-muted-dark);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.avatar-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid var(--border-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    background: rgba(255,255,255,0.02);
+    font-size: 24px;
+    color: var(--primary);
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: var(--text-muted-dark);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted-dark);
+}
+
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 12px 14px 12px 40px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-dark);
+    border-radius: 8px;
+    color: #fff;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    border-color: var(--primary);
+}
+
+.account-type-selector {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.type-btn {
+    flex: 1;
+    padding: 12px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-dark);
+    border-radius: 8px;
+    color: var(--text-muted-dark);
+    cursor: pointer;
+    text-align: center;
+    font-size: 13px;
+}
+
+.type-btn.active {
+    border-color: var(--primary);
+    background: rgba(37, 99, 235, 0.1);
+    color: #fff;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: var(--text-muted-dark);
+}
+
+.auth-footer a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* ==========================================
+   RESPONSIVIDADE E ADAPTAÇÃO PARA MOBILE
+   ========================================== */
+
+/* Ajustes gerais de layout */
+@media (max-width: 992px) {
+    body.dash-body {
+        flex-direction: column;
+    }
+
+    /* O menu lateral passa para o topo */
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar .brand {
+        padding: 15px 20px;
+        justify-content: space-between;
+    }
+
+    .sidebar-menu {
+        display: flex;
+        overflow-x: auto;
+        padding: 10px;
+        gap: 5px;
+        white-space: nowrap;
+    }
+
+    .sidebar-menu li {
+        flex-shrink: 0;
+    }
+
+    .sidebar-menu li a {
+        padding: 8px 12px;
+        font-size: 13px;
+        margin-bottom: 0;
+    }
+
+    .sidebar-menu li style {
+        margin-top: 0 !important;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+}
+
+/* Ajustes para telas pequenas (smartphones até 600px) */
+@media (max-width: 600px) {
+    /* Telas de Autenticação (Login/Cadastro) */
+    .auth-container {
+        margin: 15px;
+        padding: 20px 15px;
+        max-width: 100%;
+    }
+
+    .account-type-selector {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    /* Dashboard Header */
+    .header-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .user-profile {
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 10px;
+        border-top: 1px solid var(--border-light);
+    }
+
+    /* Grid de Métricas */
+    .metrics-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .metric-card {
+        padding: 15px;
+    }
+
+    /* Tabelas com rolagem horizontal em telas pequenas */
+    .content-section {
+        padding: 15px 10px;
+        overflow-x: auto;
+    }
+
+    .table-responsive {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .table-responsive th, 
+    .table-responsive td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+}
