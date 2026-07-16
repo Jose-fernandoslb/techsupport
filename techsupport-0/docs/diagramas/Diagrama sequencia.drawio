@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="hDhFf7ohLbH63sPlUycF">
+    <mxGraphModel dx="1414" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6YLME5ehlY1kuGofx4uB-6" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#FFFFFF,#66FFFF);" value="" vertex="1">
+          <mxGeometry height="250" width="10" x="110" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-7" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#FFFFFF,#99FF99);" value="" vertex="1">
+          <mxGeometry height="250" width="10" x="310" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-8" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#FFFFFF,#66FF66);" value="" vertex="1">
+          <mxGeometry height="190" width="10" x="510" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-9" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#FFFFFF,#66FF66);" value="" vertex="1">
+          <mxGeometry height="60" width="10" x="710" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;" target="6YLME5ehlY1kuGofx4uB-7" value="1. Preenche dados">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="320" />
+            </Array>
+            <mxPoint x="120" y="320" as="sourcePoint" />
+            <mxPoint x="180" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-11" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;" value="2. clica enviar">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="340" />
+            </Array>
+            <mxPoint x="120" y="340" as="sourcePoint" />
+            <mxPoint x="310" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-12" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;endFill=1;" value="8. Exibir Protocolo">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="540" />
+            </Array>
+            <mxPoint x="120" y="540" as="sourcePoint" />
+            <mxPoint x="310" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;endFill=1;" value="6. Sucesso ID">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="480" />
+              <mxPoint x="440" y="480" />
+            </Array>
+            <mxPoint x="320" y="480" as="sourcePoint" />
+            <mxPoint x="510" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-14" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;endFill=1;" value="7. Retorna Status 201&lt;div&gt;(Sucesso)&lt;/div&gt;">
+          <mxGeometry relative="1" width="60" x="-0.0526" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="350" y="510" />
+            </Array>
+            <mxPoint x="320" y="510" as="sourcePoint" />
+            <mxPoint x="510" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;endFill=1;" value="6. Sucesso ID">
+          <mxGeometry relative="1" width="60" x="0.0526" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="550" y="480" />
+              <mxPoint x="640" y="480" />
+            </Array>
+            <mxPoint x="520" y="480" as="sourcePoint" />
+            <mxPoint x="710" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-16" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;" value="5. SQL INSERT">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="440" />
+              <mxPoint x="640" y="440" />
+            </Array>
+            <mxPoint x="520" y="440" as="sourcePoint" />
+            <mxPoint x="710" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-17" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;" value="3. POST/ Chamados(JSON)">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="350" />
+              <mxPoint x="400" y="350" />
+              <mxPoint x="440" y="350" />
+            </Array>
+            <mxPoint x="320" y="350" as="sourcePoint" />
+            <mxPoint x="510" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;" target="6YLME5ehlY1kuGofx4uB-8" value="4. valida e gera&lt;div&gt;&amp;nbsp;protocolo&lt;/div&gt;">
+          <mxGeometry relative="1" width="60" x="-0.2" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="560" y="390" />
+              <mxPoint x="560" y="410" />
+            </Array>
+            <mxPoint x="520" y="390" as="sourcePoint" />
+            <mxPoint x="540" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-23" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;fillColor=light-dark(#FFFFFF,#66FFFF);" value="" vertex="1">
+          <mxGeometry height="370" width="20" x="105" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Usuario" vertex="1">
+          <mxGeometry height="30" width="60" x="85" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-25" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Interface_Web&lt;div&gt;(frontend)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="370" width="100" x="265" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-27" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="API_Backend&lt;div&gt;(Servidor)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="370" width="100" x="465" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="6YLME5ehlY1kuGofx4uB-28" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Banco_Dados" vertex="1">
+          <mxGeometry height="370" width="100" x="665" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
